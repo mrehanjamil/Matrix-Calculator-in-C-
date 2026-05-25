@@ -1,0 +1,4 @@
+﻿  Project FOP.cpp
+D:\2 Samaster\FOP\Project FOP\Project FOP.cpp(102,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\2 Samaster\FOP\Project FOP\Project FOP.cpp(435,21): warning C4129: 'R': unrecognized character escape sequence
+  Project FOP.vcxproj -> D:\2 Samaster\FOP\Project FOP\x64\Debug\Project FOP.exe
